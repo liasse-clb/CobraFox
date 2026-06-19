@@ -1,0 +1,15 @@
+TelaEditarCliente.class
+repositories\UsuarioRepository.class
+database\Conexao.class
+TelaDeAdicionarClientes.class
+models\Usuario.class
+repositories\ClienteRepository.class
+TelaDeCadastro.class
+com\mycompany\cobrafox\CobraFox.class
+TelaDeLogin.class
+models\Cliente.class
+TelaPrincipal.class
+database\TestarConexao.class
+models\Cobranca.class
+repositories\CobrancaRepository.class
+TelaDeCadastrarCobranca.class
